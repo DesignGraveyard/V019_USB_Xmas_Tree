@@ -13,7 +13,7 @@ In the video I will walk you through the assembly instruction and explain how th
 
 # Links:  
 Get the PCB or Gerber files here: https://www.pcbway.com/project/shareproject/USB_Xmas_Tree_633182a4.html  
-Resistor color codes: https://resistorcolorcodecalc.com/ 
+Resistor color codes: https://resistorcolorcodecalc.com/
 
 # Files: 
 1.USB Xmas Tree assembly instruction.pdf  - step by step assembly instruction  
