@@ -3,6 +3,8 @@ The holidays are coming, so today’s video is a Xmas special: We build a USB-Ch
 With just four transistors and a handful of passive components you can fill your workshop with a little festive glow that will get you into the xmas mood! 
 If you are new to it, I hope this project sparks you passion for electronics! 
 
+<a href="https://www.pcbway.com/project/shareproject/USB_Xmas_Tree_633182a4.html"><img src="https://www.pcbway.com/project/img/images/frompcbway-1220.png" alt="PCB from PCBWay" /></a>
+
 In the video I will walk you through the assembly instruction and explain how the circuit works.  
 
 # Check out the video <Click>:  
