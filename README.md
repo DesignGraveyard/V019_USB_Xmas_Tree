@@ -7,7 +7,7 @@ In the video I will walk you through the assembly instruction and explain how th
 
 # Check out the video <Click>:  
 
-[![Watch the video](https://img.youtube.com/vi/MeFAjyUaPfo/maxresdefault.jpg)](https://youtu.be/MeFAjyUaPfo)  
+[![Watch the video](https://img.youtube.com/vi/1aVpHRhTAtY/maxresdefault.jpg)](https://youtu.be/1aVpHRhTAtY)  
 
 # Links:  
 Get the PCB or Gerber files here: https://www.pcbway.com/project/shareproject/USB_Xmas_Tree_633182a4.html  
